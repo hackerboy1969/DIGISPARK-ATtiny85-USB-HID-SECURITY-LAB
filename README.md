@@ -1,13 +1,4 @@
 # 🔐 Digispark ATtiny85 – USB Security & Embedded Systems Lab
-<img width="1024" height="1024" alt="image" src="https://github.com/user-attachments/assets/86ea4116-0779-4f3d-a3e6-ad0fba1a6034" />
-<img width="600" height="600" alt="image" src="https://github.com/user-attachments/assets/392d3622-5991-4573-b5a0-e9cf87d62a37" />
-<img width="968" height="557" alt="image" src="https://github.com/user-attachments/assets/1e42cd28-d77b-40d8-a144-88a413862c34" />
-<img width="690" height="424" alt="image" src="https://github.com/user-attachments/assets/5b14f666-5872-4d4e-938a-035621a35831" />
-<img width="1000" height="1000" alt="image" src="https://github.com/user-attachments/assets/d050ecfa-4af1-48c7-915d-ddf1a598536a" />
-<img width="600" height="461" alt="image" src="https://github.com/user-attachments/assets/a7cff313-6109-4a85-a736-a3da0c18579c" />
-<img width="450" height="444" alt="image" src="https://github.com/user-attachments/assets/e5ef695a-75d0-40e5-9c61-419c067af565" />
-
-
 ## 📌 Project Overview
 
 The Digispark ATtiny85 USB Security Lab is an educational embedded-systems project developed using the ATtiny85 microcontroller and Digispark USB development board.
@@ -169,7 +160,7 @@ Embedded Systems | Cybersecurity | VAPT | USB HID | Arduino | Hardware Security
 If you find this educational project useful, consider starring the repository and sharing it with other embedded-systems enthusiasts.
 
 ---
-Tips for attiny85. 
+## ☑️ Tips for attiny85. 
 1 = when you upload hex bootloader into attiny then you can get direct output all gpio pin (no need any circuit).
 2= if you upload boothloader by arduino IDE then you get direct output only gpio pin 1 (no need any circuit), if you use this into digispark circuit then you can GET all gpio pin output.
 
@@ -192,5 +183,13 @@ ________________________________________
 note [1]: There is also a 128kHz clock, but most people will find this too slow.
 note [2]: Instead of a crystal a ceramic resonator may be used. It is slightly less accurate, but cheaper and doesn't need the extra capacitors.
 note [3]: 0.4 - 20MHz for the ATtiny85, although crystals are only available with certain frequencies in this range. Below 5V the maximum clock frequency is less than 20MHz.
+
+<img width="1024" height="1024" alt="image" src="https://github.com/user-attachments/assets/86ea4116-0779-4f3d-a3e6-ad0fba1a6034" />
+<img width="600" height="600" alt="image" src="https://github.com/user-attachments/assets/392d3622-5991-4573-b5a0-e9cf87d62a37" />
+<img width="968" height="557" alt="image" src="https://github.com/user-attachments/assets/1e42cd28-d77b-40d8-a144-88a413862c34" />
+<img width="690" height="424" alt="image" src="https://github.com/user-attachments/assets/5b14f666-5872-4d4e-938a-035621a35831" />
+<img width="1000" height="1000" alt="image" src="https://github.com/user-attachments/assets/d050ecfa-4af1-48c7-915d-ddf1a598536a" />
+<img width="600" height="461" alt="image" src="https://github.com/user-attachments/assets/a7cff313-6109-4a85-a736-a3da0c18579c" />
+<img width="450" height="444" alt="image" src="https://github.com/user-attachments/assets/e5ef695a-75d0-40e5-9c61-419c067af565" />
 
 **Created by Yaswanth Maruthi**

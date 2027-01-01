@@ -141,14 +141,6 @@ This repository is intended for educational embedded-systems and cybersecurity r
 
 This project is not intended to provide unauthorized access to protected devices or networks.
 
-## 📚 References
-
-- Microchip ATtiny85: [https://www.microchip.com/en-us/product/ATtiny85](https://www.microchip.com/en-us/product/ATtiny85)
-- Arduino IDE: [https://www.arduino.cc/en/software/](https://www.arduino.cc/en/software/)
-- Digistump AVR: [https://github.com/ArminJo/DigistumpArduino](https://github.com/ArminJo/DigistumpArduino)
-- ATTinyCore: [https://github.com/SpenceKonde/ATTinyCore](https://github.com/SpenceKonde/ATTinyCore)
-- Micronucleus: [https://github.com/micronucleus/micronucleus](https://github.com/micronucleus/micronucleus)
-
 ## 👨‍💻 Author
 
 **Yaswanth Maruthi**
@@ -180,6 +172,7 @@ It's also possible to use the clock signal from an external oscillator, but note
 Normally the software runs faster or slower in proportion to the clock frequency. However the Arduino software is clever enough to take the CPU clock into account, so
 
 delay(1000);
+
 always produces a one-second delay. It also tries to ensure that
 
 Serial.begin(9600)

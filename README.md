@@ -181,8 +181,11 @@ always produces serial data at 9600 bits per second.
 What the Arduino software can't do is account for an inaccurate clock. The simplest thing to do is to use an external crystal, as these are manufactured to a high accuracy. Alternatively you can tune the frequency of the internal oscillator, by adjusting the value stored in the OSCCAL register (check the datasheet for more details).
 ________________________________________
 note [1]: There is also a 128kHz clock, but most people will find this too slow.
+
 note [2]: Instead of a crystal a ceramic resonator may be used. It is slightly less accurate, but cheaper and doesn't need the extra capacitors.
+
 note [3]: 0.4 - 20MHz for the ATtiny85, although crystals are only available with certain frequencies in this range. Below 5V the maximum clock frequency is less than 20MHz.
+
 
 <img width="1024" height="1024" alt="image" src="https://github.com/user-attachments/assets/86ea4116-0779-4f3d-a3e6-ad0fba1a6034" />
 <img width="600" height="600" alt="image" src="https://github.com/user-attachments/assets/392d3622-5991-4573-b5a0-e9cf87d62a37" />

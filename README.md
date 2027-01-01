@@ -169,14 +169,21 @@ If you find this educational project useful, consider starring the repository an
 5 = Without Digispark circuit attiny85 direct can’t works as milliseconds time properly.
 
 6=  Be careful with the terminology: An oscillator is a circuit which generates the clock signal required by the CPU. A crystal is just one part of one type of oscillator circuit.
+
 There are two types of oscillator built into the ATtiny85:
+
 •	One type uses an on-chip resistor and capacitor to generate an 8MHz clock[1]. It needs no external components, but it is not very accurate.
+
 •	The second type requires an external crystal[2] plus two capacitors. The external components take up space and cost, but the resulting clock is very accurate. You can also choose any frequency, within certain limits[3].
+
 It's also possible to use the clock signal from an external oscillator, but note that this is not the same as using an external crystal.
 Normally the software runs faster or slower in proportion to the clock frequency. However the Arduino software is clever enough to take the CPU clock into account, so
+
 delay(1000);
 always produces a one-second delay. It also tries to ensure that
+
 Serial.begin(9600)
+
 always produces serial data at 9600 bits per second.
 What the Arduino software can't do is account for an inaccurate clock. The simplest thing to do is to use an external crystal, as these are manufactured to a high accuracy. Alternatively you can tune the frequency of the internal oscillator, by adjusting the value stored in the OSCCAL register (check the datasheet for more details).
 ________________________________________
@@ -194,5 +201,6 @@ note [3]: 0.4 - 20MHz for the ATtiny85, although crystals are only available wit
 <img width="1000" height="1000" alt="image" src="https://github.com/user-attachments/assets/d050ecfa-4af1-48c7-915d-ddf1a598536a" />
 <img width="600" height="461" alt="image" src="https://github.com/user-attachments/assets/a7cff313-6109-4a85-a736-a3da0c18579c" />
 <img width="450" height="444" alt="image" src="https://github.com/user-attachments/assets/e5ef695a-75d0-40e5-9c61-419c067af565" />
+
 
 **Created by Yaswanth Maruthi**
